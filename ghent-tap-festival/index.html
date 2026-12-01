@@ -370,6 +370,7 @@ html,body{overflow-x:clip}
 }
 html.sdc-nav-on section[id]{scroll-margin-top:132px}
 @media(max-width:1000px){html.sdc-nav-on section[id]{scroll-margin-top:88px}}
+.tt-taster{margin-top:32px;padding-top:24px;border-top:2px solid var(--ink)}.tt-taster h3{font-size:clamp(22px,3vw,30px);margin:0 0 12px}.tt-taster p{margin:4px 0;font-size:17px}
 </style>
 <script src="https://links.shoonyadance.com/sdc-nav-sub.js" defer></script>
 </head>
@@ -450,10 +451,10 @@ html.sdc-nav-on section[id]{scroll-margin-top:132px}
   <div class="wrap">
     <div class="sec-head">
       <h2 class="cond drift" data-scene>Programme</h2>
-      <p>Classes at Shoonya Dance Centre. Pick the ones at your level.</p>
+      <p>Each workshop lasts 90 minutes. At Shoonya Dance Centre. Pick the ones at your level.</p>
     </div>
-    <p id="tt-note" class="tt-note">Times follow once the programme is confirmed.</p>
-    <div id="tt-days" class="days"></div>
+    <div id="tt-days" class="days"><div class="day"><h3 class="cond">Saturday 6 March</h3><div class="row"><time>10:00</time><div><strong>Daniel Borak</strong><span>Intermediate</span></div></div><div class="row"><time>11:45</time><div><strong>Daniel Borak</strong><span>Advanced</span></div></div><div class="row"><time>13:30</time><div><strong>Tommaso Maria Parazzoli</strong><span>Advanced beginners</span></div></div><div class="row"><time>15:15</time><div><strong>Tommaso Maria Parazzoli</strong><span>Intermediate–advanced</span></div></div><div class="row row--show"><time>20:00</time><div><strong>Wooden Impact · <em>Ta-Bamm!!!</em></strong><span>Theater Scala</span></div></div></div><div class="day"><h3 class="cond">Sunday 7 March</h3><div class="row"><time>10:00</time><div><strong>Daniel Borak</strong><span>Intermediate–advanced</span></div></div><div class="row"><time>11:45</time><div><strong>Manuel Leuenberger</strong><span>The Architecture of Rhythm · all levels</span></div></div><div class="row"><time>13:30</time><div><strong>Daniel Borak</strong><span>Advanced beginners</span></div></div><div class="row"><time>15:15</time><div><strong>Tommaso Maria Parazzoli</strong><span>Intermediate</span></div></div><div class="row"><time>17:00</time><div><strong>Tommaso Maria Parazzoli</strong><span>Advanced</span></div></div></div></div>
+    <div class="tt-taster"><h3>Free taster · Teddy Robinet</h3><p>Saturday 6 March · 17:00 · 60 minutes</p><p>No tap experience needed. At Shoonya Dance Centre.</p></div>
   </div>
 </section>
 
@@ -473,7 +474,7 @@ html.sdc-nav-on section[id]{scroll-margin-top:132px}
       <h2 class="cond">Once a year, a weekend of tap in Ghent.</h2>
       <p>Shoonya Dance Centre and Tapdance Promotion organise the festival together. Dancers who take tap classes in Belgium, the Netherlands and further away come to train with international guest teachers and see them perform.</p>
       <p>The first edition was in 2023. 2027 is the fifth.</p>
-      <p class="about-credit">Presented by Shoonya Dance Centre &amp; Tapdance Promotion<br>At Shoonya Dance Centre · Stapelplein 41, 9000 Gent<br>Organised with the support of Stad Gent &amp; Gent Sport</p>
+      <p class="about-credit">Presented by Shoonya Dance Centre &amp; Tapdance Promotion<br>At Shoonya Dance Centre · Stapelplein 41, 9000 Gent<br>Organised with the support of Stad Gent</p>
     </div>
     <figure class="about-ph">
       <div class="fw" data-px data-rv><img src="assets/hero-tap.jpg" alt="Tap performance at the Ghent Tap Festival" width="931" height="1400" loading="lazy"></div>
@@ -506,7 +507,7 @@ html.sdc-nav-on section[id]{scroll-margin-top:132px}
 <footer class="colo" id="contact">
   <div class="wrap">
     <p class="big">Tap workshops and an evening show in Ghent, once a year since 2023.</p>
-    <p>Presented by Shoonya Dance Centre &amp; Tapdance Promotion<br>With the support of Stad Gent &amp; Gent Sport</p>
+    <p>Presented by Shoonya Dance Centre &amp; Tapdance Promotion<br>With the support of Stad Gent</p>
     <div class="colo-links">
       <a href="http://tapdans.be" target="_blank" rel="noopener noreferrer">tapdans.be</a>
       <a href="https://www.instagram.com/tapdancepromotion" target="_blank" rel="noopener noreferrer">@tapdancepromotion</a>
@@ -522,115 +523,6 @@ html.sdc-nav-on section[id]{scroll-margin-top:132px}
 </footer>
 
 <script>
-/* Programme timetable. No times live in this file on purpose (public repo).
-   Fill it in only once the programme is confirmed: set confirmed to true and add the days.
-   Row fields: time, name, level. A show entry adds type:"show" (black highlighted row)
-   and may add title (the show title, shown in italics) and place (shown on the second line).
-   const TIMETABLE = {
-     confirmed: true,
-     days: [
-       { label: "Saturday 6 March", rows: [
-         { time: "HH:MM", name: "Teacher name", level: "Level" },
-         { time: "HH:MM", type: "show", name: "Group name", title: "Show title", level: "Venue" }
-       ] },
-       { label: "Sunday 7 March", rows: [
-         { time: "HH:MM", name: "Teacher name", level: "Level" }
-       ] }
-     ]
-   };
-*/
-const TIMETABLE = {
- "confirmed": true,
- "days": [
-  {
-   "label": "Saturday 6 March",
-   "rows": [
-    {
-     "time": "10:00–11:30",
-     "name": "Daniel Borak",
-     "level": "Intermediate"
-    },
-    {
-     "time": "11:45–13:15",
-     "name": "Daniel Borak",
-     "level": "Advanced"
-    },
-    {
-     "time": "13:30–15:00",
-     "name": "Tommaso Maria Parazzoli",
-     "level": "Advanced beginners"
-    },
-    {
-     "time": "15:15–16:45",
-     "name": "Tommaso Maria Parazzoli",
-     "level": "Intermediate–advanced"
-    },
-    {
-     "time": "17:00–18:00",
-     "name": "Free taster class",
-     "level": "with Teddy Robinet · for people who have never tapped"
-    },
-    {
-     "time": "20:00",
-     "type": "show",
-     "name": "Wooden Impact",
-     "title": "Ta-Bamm!!!",
-     "level": "Theater Scala"
-    }
-   ]
-  },
-  {
-   "label": "Sunday 7 March",
-   "rows": [
-    {
-     "time": "10:00–11:30",
-     "name": "Daniel Borak",
-     "level": "Intermediate–advanced"
-    },
-    {
-     "time": "11:45–13:15",
-     "name": "Manuel Leuenberger",
-     "level": "The Architecture of Rhythm · all levels"
-    },
-    {
-     "time": "13:30–15:00",
-     "name": "Daniel Borak",
-     "level": "Advanced beginners"
-    },
-    {
-     "time": "15:15–16:45",
-     "name": "Tommaso Maria Parazzoli",
-     "level": "Intermediate"
-    },
-    {
-     "time": "17:00–18:00",
-     "name": "Tommaso Maria Parazzoli",
-     "level": "Advanced"
-    }
-   ]
-  }
- ]
-};
-(function(){
-  var host=document.getElementById('tt-days'), note=document.getElementById('tt-note');
-  if(!host||!TIMETABLE.confirmed||!TIMETABLE.days||!TIMETABLE.days.length) return;
-  function el(tag,cls,txt){var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e;}
-  TIMETABLE.days.forEach(function(d){
-    var day=el('div','day'); day.appendChild(el('h3','cond',d.label||''));
-    (d.rows||[]).forEach(function(r){
-      var row=el('div','row'+(r.type==='show'?' row--show':''));
-      row.appendChild(el('time',null,r.time||''));
-      var box=el('div'), s=el('strong',null,r.name||'');
-      if(r.title){ s.appendChild(document.createTextNode(' \u00b7 ')); s.appendChild(el('em',null,r.title)); }
-      box.appendChild(s);
-      var sub=r.level||r.place||''; if(sub) box.appendChild(el('span',null,sub));
-      row.appendChild(box); day.appendChild(row);
-    });
-    host.appendChild(day);
-  });
-  if(note) note.hidden=true;
-})();
-
 (function(){if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;var d=document.documentElement;d.classList.add('motion');
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});
 document.querySelectorAll('[data-rv],.rise').forEach(function(el){io.observe(el)});
