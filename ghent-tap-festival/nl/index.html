@@ -252,7 +252,7 @@ section[id]{scroll-margin-top:0}
 .where div{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:14px 0;border-bottom:1px solid var(--rule);font-size:19px}
 .where b{font-stretch:62%;font-weight:900;text-transform:uppercase;font-size:24px;line-height:1.1}
 .jump{position:relative;align-self:stretch;min-height:520px}
-.jump img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;mix-blend-mode:multiply;filter:grayscale(1) brightness(1.55) contrast(1.6);object-position:50% 40%}
+.jump img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;object-position:50% 40%}
 .jump small{position:absolute;right:0;bottom:-22px;font-size:13px}
 .acts{margin-top:44px;border-top:2px solid var(--rule)}
 .act{display:grid;grid-template-columns:220px minmax(0,5fr) minmax(0,6fr);gap:32px;align-items:start;padding:20px 0;border-bottom:1px solid var(--rule)}
@@ -358,7 +358,8 @@ html,body{overflow-x:clip}
  .reel-bar{padding:0 18px 22px}
  .bar .wrap{height:68px}.bar .logo-h{display:none}.bar .logo-s{display:block;height:44px}.bar nav{gap:14px;font-size:14px}.bar nav .hide{display:none}
  .poster-top{grid-template-columns:1fr;padding-top:28px}
- .jump{min-height:360px;order:-1}
+ .jump{min-height:0;aspect-ratio:4/5;order:-1}
+ .jump img{object-position:50% 15%}
  .where div{grid-template-columns:1fr;gap:2px}
  .act{grid-template-columns:96px 1fr;gap:6px 16px}.act--show{grid-template-columns:1fr!important}.act--show .ph{grid-row:auto}.act--show .ph img{width:100%!important;height:auto!important}.act .ph{grid-row:span 2}.act .ph img{width:96px;height:120px}.band img{aspect-ratio:3/2}
  .poster-foot{flex-direction:column;align-items:flex-start}
