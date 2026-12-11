@@ -168,7 +168,7 @@
       "name": "Tickets & registration",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Workshop registration opens soon. €30 per workshop until 31 January 2027, €35 from 1 February 2027. A Shoonya ID is required. Tickets for the show are sold by Minard."
+        "text": "Workshop registration from 14 December 2026, 09:00. €30 per workshop until 31 January 2027, €35 from 1 February 2027. A Shoonya ID is required. Tickets for the show are sold by Minard."
       }
     },
     {
@@ -411,7 +411,7 @@ html.sdc-nav-on section[id]{scroll-margin-top:132px}
           <div><b>Workshops</b><span>Shoonya Dance Centre · Stapelplein 41, 9000 Gent</span></div>
           <div><b>Show · Sat 6 March</b><span>Theater Scala · Dendermondsesteenweg 163, 9000 Gent</span></div>
         </div>
-        <div class="cta" id="tickets"><a class="cta-btn primary" href="https://www.minard.be/agenda/wooden-impact-6ftb" target="_blank" rel="noopener noreferrer"><span class="m">Tickets · Ta-Bamm!!!</span><span class="s">Tickets via Minard · Theater Scala</span></a><a class="cta-btn" aria-disabled="true"><span class="m">Register for workshops</span><span class="s">Registration opens soon</span></a></div>
+        <div class="cta" id="tickets"><a class="cta-btn primary" href="https://www.minard.be/agenda/wooden-impact-6ftb" target="_blank" rel="noopener noreferrer"><span class="m">Tickets · Ta-Bamm!!!</span><span class="s">Tickets via Minard · Theater Scala</span></a><a class="cta-btn" aria-disabled="true" data-open-href="https://portal.shoonyadance.com/register/event/ghent-tap-festival-2027"><span class="m">Register for workshops</span><span class="s" data-open-text="Book in the Shoonya app">Opens 14 December, 09:00</span></a></div>
       </div>
       <figure class="jump">
         <img src="assets/wooden-impact-duo.jpg" alt="Wooden Impact: Daniel Borak jumping with marimba mallets, Manuel Leuenberger holding a marimba" width="1100" height="1560">
@@ -449,8 +449,8 @@ html.sdc-nav-on section[id]{scroll-margin-top:132px}
     </div>
 
     <div class="poster-foot">
-      <span>Registration opens soon.</span>
-      <a href="https://www.instagram.com/shoonyadance" target="_blank" rel="noopener noreferrer">Follow @shoonyadance to hear first →</a>
+      <span data-open-text="Workshop registration is open.">Registration opens 14 December, 09:00.</span>
+      <a href="https://www.instagram.com/shoonyadance" target="_blank" rel="noopener noreferrer" data-open-href="https://portal.shoonyadance.com/register/event/ghent-tap-festival-2027" data-open-text="Register for the workshops →">Follow @shoonyadance to hear first →</a>
     </div>
   </div>
 </section>
@@ -472,7 +472,7 @@ html.sdc-nav-on section[id]{scroll-margin-top:132px}
     <div class="sec-head" style="margin-bottom:0"><h2 class="cond">Practical</h2></div>
     <div class="fact rise"><b>The venue</b><p>Workshops are at Shoonya Dance Centre, Stapelplein 41, 9000 Gent, a 10-minute walk from Gent-Dampoort station. There is street parking on Stapelplein. The Saturday evening show is at Theater Scala, Dendermondsesteenweg 163, 9000 Gent.</p></div>
     <div class="fact rise"><b>Who it's for</b><p>Dancers who already take tap classes. Workshops are split by level, from advanced beginners to advanced, so you pick the classes that fit you. The free taster class is for people who have never tapped.</p></div>
-    <div class="fact rise"><b>Tickets &amp; registration</b><p>Workshop registration opens soon. €30 per workshop until 31 January 2027, €35 from 1 February 2027. A Shoonya ID is required. Tickets for the show are sold by <a href="https://www.minard.be/agenda/wooden-impact-6ftb" target="_blank" rel="noopener noreferrer">Minard</a>.</p></div>
+    <div class="fact rise"><b>Tickets &amp; registration</b><p><span data-open-text="Workshop registration is open.">Workshop registration opens 14 December 2026 at 09:00.</span> €30 per workshop until 31 January 2027, €35 from 1 February 2027. A Shoonya ID is required. Tickets for the show are sold by <a href="https://www.minard.be/agenda/wooden-impact-6ftb" target="_blank" rel="noopener noreferrer">Minard</a>.</p></div>
     <div class="fact rise"><b>Questions</b><p>Reach us through the <a href="https://www.shoonyadance.com/contact" target="_blank" rel="noopener noreferrer">Shoonya contact page</a>, or follow @shoonyadance for news and announcements.</p></div>
   </div>
 </section>
@@ -541,5 +541,6 @@ addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(u
 
 (function(){var v=document.getElementById('reel'),b=document.getElementById('reel-btn');if(!v||!b)return;if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){v.pause();b.hidden=true;return}b.addEventListener('click',function(){if(v.paused){v.play();b.textContent='Pause';b.setAttribute('aria-pressed','false')}else{v.pause();b.textContent='Play';b.setAttribute('aria-pressed','true')}})})();
 </script>
+<script>(function(){if(Date.now()<Date.parse("2026-12-14T08:00:00Z"))return;document.querySelectorAll("[data-open-text]").forEach(function(e){e.textContent=e.getAttribute("data-open-text")});document.querySelectorAll("[data-open-href]").forEach(function(a){a.href=a.getAttribute("data-open-href");a.removeAttribute("aria-disabled");a.removeAttribute("target");a.removeAttribute("rel")})})();</script>
 </body>
 </html>
